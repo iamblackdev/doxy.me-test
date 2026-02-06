@@ -1,0 +1,4 @@
+.sb-group-row {
+	display: flex;
+	gap: 8px;
+}

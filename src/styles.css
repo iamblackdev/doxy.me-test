@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+html,
+body {
+	height: 100vh;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Poppins', sans-serif;
+	font-optical-sizing: auto;
+}
+
+body {
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+	height: 100vh;
+	background: url('/public/woman-fullsize.jpg');
+	background-repeat: no-repeat;
+	background-position: center top;
+	background-size: auto 100%;
+}
+
+#root {
+	margin-bottom: 24px;
+}

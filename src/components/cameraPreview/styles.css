@@ -1,0 +1,33 @@
+.camera-frame {
+	position: absolute;
+	top: 0;
+	right: 48px;
+
+	height: 260px;
+	width: 300px;
+
+	padding: 16px;
+	display: flex;
+	align-items: flex-start;
+
+	background-color: #65cccc;
+	background-image: url('https://res.cloudinary.com/blackdev01/image/upload/v1770318023/ChatGPT_Image_Feb_5_2026_08_00_03_PM_czlxsh.png');
+	background-size: cover;
+	background-position: center;
+
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+	border: 2px solid rgba(255, 255, 255, 0.8);
+	border-radius: 12px;
+}
+
+.camera-label {
+	background-color: black;
+	border-radius: 9999px;
+	padding: 4px 8px;
+}
+
+.camera-label span {
+	color: white;
+	font-size: 12px;
+	font-weight: 500;
+}
